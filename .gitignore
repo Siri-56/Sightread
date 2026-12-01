@@ -1,0 +1,17 @@
+# Build products
+/build/
+/DerivedData/
+*.app/
+*.dSYM/
+*.o
+*.zip
+
+# macOS and Xcode user state
+.DS_Store
+xcuserdata/
+*.xcuserstate
+
+# Local credentials
+.env
+.env.*
+!.env.example
